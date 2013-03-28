@@ -1,4 +1,5 @@
-# 2013-03-27
+## 2013-03-27
+
 
 	[22:06] <back2dos> ok, well Nicolas is basically ok with the idea of disecting the project
 	[22:06] <back2dos> so we can put all the bells and whistels we want into the site
