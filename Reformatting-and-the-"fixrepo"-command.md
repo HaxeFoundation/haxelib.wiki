@@ -2,7 +2,7 @@ In order to fix [an issue](https://github.com/HaxeFoundation/haxelib/issues/529)
 
 ### Warnings
 
-When running any Haxelib command which accesses a repository which has been created by Haxelib 4.0.2 or earlier, the following warning is displayed:
+When running any Haxelib command which accesses a repository which has been created by Haxelib older than 4.2.0, the following warning is displayed:
 ```
 Warning: Repository requires reformatting. To reformat, run `haxelib fixrepo`.
 ```
@@ -15,7 +15,7 @@ Running this command will make the required changes to the repository in questio
 
 ### Changes
 
-When reformatting from 4.0.2 (or earlier) to nightly
+When reformatting from older versions to 4.2.0
 
 - All library directories are changed to be all lowercase (may result in directory contents being merged)
 - All existing library versions are moved to the new lowercase directory
